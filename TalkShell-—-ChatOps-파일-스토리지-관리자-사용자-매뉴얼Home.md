@@ -255,7 +255,7 @@ cd <path> | 디렉토리(폴더)를 이동합니다. | cd ~/downloads, cd .., cd
 </ul>
 </li>
 </ul>
-<!-- notionvc: accbe64c-e329-4b2b-8a08-98e1705ed337 --># 0. 이 프로그램은 무엇인가요?
+<!-- notionvc: dffd584d-d9f5-4ef1-bf19-401beaf31fcc --># 0. 이 프로그램은 무엇인가요?
 
 UFMS는 **터미널(명령어 기반 화면)에서 작동하는 파일 스토리지 관리 프로그램**입니다.
 
